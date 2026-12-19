@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laxman Chaudhary | IT & Cybersecurity Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+header {
+    background: #111827;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #263449;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    padding: 110px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #111827, #172554);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    margin: 20px 8px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #172033;
+    padding: 25px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p, .card li {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.education {
+    max-width: 750px;
+    margin: auto;
+}
+
+.education .card {
+    margin-bottom: 20px;
+}
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 30px;
+    color: #94a3b8;
+    border-top: 1px solid #263449;
+}
+
+a {
+    color: #38bdf8;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Laxman Chaudhary</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm <span>Laxman Chaudhary</span></h1>
+    <h2>IT Support | Networking | Cybersecurity</h2>
+
+    <p>
+        Cybersecurity diploma graduate with hands-on technical
+        experience in IT support, network troubleshooting,
+        Windows Server administration, Active Directory and Linux.
+        Passionate about technology, problem-solving and continuous learning.
+    </p>
+
+    <a class="btn" href="#projects">Explore My Projects</a>
+    <a class="btn" href="https://github.com/laxmanchaudhary478">
+        Visit My GitHub
+    </a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am an IT professional with a background in technical
+            support and a Diploma in Cybersecurity from CDI College.
+            My interests include IT infrastructure, system administration,
+            networking and information security.
+        </p>
+
+        <p>
+            I enjoy building practical home labs, troubleshooting
+            technical problems and learning new technologies.
+            I am continuously developing my skills through
+            hands-on projects and professional experience.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="card">
+            <h3>Operating Systems</h3>
+            <p>Windows 10/11, Windows Server 2022,
+            Linux and Kali Linux.</p>
+        </div>
+
+        <div class="card">
+            <h3>Networking</h3>
+            <p>TCP/IP, DNS, DHCP, IP addressing,
+            network troubleshooting and Wi-Fi.</p>
+        </div>
+
+        <div class="card">
+            <h3>System Administration</h3>
+            <p>Active Directory, Domain Controllers,
+            User Management, Group Policy and DNS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Virtualization</h3>
+            <p>QEMU/KVM, Virtual Machine Manager,
+            virtual machines and virtual networking.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cybersecurity</h3>
+            <p>Security fundamentals, digital forensics,
+            ethical hacking concepts and system security.</p>
+        </div>
+
+        <div class="card">
+            <h3>IT Support</h3>
+            <p>Hardware troubleshooting, Windows support,
+            Microsoft 365 and technical customer service.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Technical Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="card">
+            <h3>Windows Server 2022 & Active Directory Lab</h3>
+            <p>
+                Built a practical Windows Server environment
+                using QEMU/KVM virtualization.
+            </p>
+            <ul>
+                <li>Configured Domain Controller LAB-DC01</li>
+                <li>Created lab.local domain</li>
+                <li>Configured DNS and reverse DNS</li>
+                <li>Joined Windows client to domain</li>
+                <li>Practised domain user login</li>
+            </ul>
+            <p>
+                <a href="https://github.com/laxmanchaudhary478/Windows-Server-and-Windows-Client-Configuration">
+                View Project on GitHub
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Linux & Virtualization Lab</h3>
+            <p>
+                Practising Linux system administration
+                and virtual machine management.
+            </p>
+            <ul>
+                <li>Kali Linux environment</li>
+                <li>QEMU/KVM virtualization</li>
+                <li>Virtual Machine Manager</li>
+                <li>Linux command-line practice</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Networking & Troubleshooting Lab</h3>
+            <p>
+                Developing practical networking and
+                infrastructure troubleshooting skills.
+            </p>
+            <ul>
+                <li>IP configuration</li>
+                <li>DNS troubleshooting</li>
+                <li>Network connectivity testing</li>
+                <li>Virtual network configuration</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Cybersecurity Practice</h3>
+            <p>
+                Building foundational cybersecurity
+                knowledge through practical learning.
+            </p>
+            <ul>
+                <li>Security fundamentals</li>
+                <li>Linux security tools</li>
+                <li>Digital forensics concepts</li>
+                <li>Security awareness</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education & Certifications</h2>
+
+    <div class="education">
+
+        <div class="card">
+            <h3>Diploma in Cybersecurity</h3>
+            <p>CDI College, Alberta, Canada</p>
+        </div>
+
+        <div class="card">
+            <h3>Technical Training & Certifications</h3>
+            <ul>
+                <li>Ethical Hacker Pro</li>
+                <li>Security Pro</li>
+                <li>Server Pro 2016 Identity</li>
+                <li>Server Pro 2016 Installation and Storage</li>
+                <li>Server Pro 2016 Networking</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="about">
+        <p>
+            I am interested in IT Support, Help Desk,
+            NOC Analyst and entry-level Cybersecurity opportunities.
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/laxmanchaudhary478">
+            github.com/laxmanchaudhary478
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Laxman Chaudhary | IT & Cybersecurity Portfolio</p>
+    <p>Built with HTML and CSS | Hosted on GitHub Pages</p>
+</footer>
+
+</body>
+</html>
