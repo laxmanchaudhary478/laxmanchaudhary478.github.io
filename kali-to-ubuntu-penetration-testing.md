@@ -22,4 +22,8 @@ Learn how to identify network information, check connectivity, and discover devi
 
 Commands Practiced
 
-Command : Check IP Address
+Command : hostname
+- Displays the computer's hostname (computer name).
+- Helps identify which machine you are working on.
+- In cybersecurity, identifying the correct target system is important.
+
